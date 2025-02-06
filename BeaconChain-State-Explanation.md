@@ -1,4 +1,4 @@
-## BeaconChain ER Diagram 
+### BeaconChain ER Diagram 
 <img width="1037" alt="Screenshot 2025-02-06 at 13 15 01" src="https://github.com/user-attachments/assets/01a8925a-5aa9-42a7-bb13-aea4e39f9039" />
 
 
